@@ -12,7 +12,7 @@ type PackageModule = typeof import("../src/index.ts");
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const dist = (file: string): string => path.join(root, "dist", file);
 const isBuilt = ["index.mjs", "index.cjs", "index.d.mts", "index.d.cts"].every((file) => existsSync(dist(file)));
-const skip = isBuilt ? false : "build output missing, run `npm run build` first";
+const skip = isBuilt ? false : "build output missing, run `pnpm run build` first";
 const dir = useTempDir();
 
 async function loadFormats(): Promise<[string, PackageModule][]> {

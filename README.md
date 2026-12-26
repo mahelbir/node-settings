@@ -1,7 +1,7 @@
 # node-settings
 
 [![npm version](https://img.shields.io/npm/v/@mahelbir/settings.svg)](https://www.npmjs.com/package/@mahelbir/settings)
-[![license](https://img.shields.io/npm/l/@mahelbir/settings.svg)](LICENSE)
+[![license](https://img.shields.io/github/license/mahelbir/node-settings.svg)](https://github.com/mahelbir/node-settings/blob/HEAD/LICENSE)
 
 Settings manager for Node.js with deep get/set, a pluggable store, optional schema validation and
 auto-refresh.
